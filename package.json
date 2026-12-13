@@ -14,8 +14,8 @@
     "type-check": "astro check"
   },
   "dependencies": {
-    "@astrojs/netlify": "^6.5.5",
-    "astro": "^5.12.8",
+    "@astrojs/netlify": "^8.2.15",
+    "astro": "^7.5.1",
     "tailwindcss": "^3.4.0"
   },
   "devDependencies": {
